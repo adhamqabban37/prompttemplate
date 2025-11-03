@@ -124,7 +124,7 @@ services:
 
   # Local Vite dev server running in Node 20 for stability on Windows
   frontend-dev:
-    image: node:20-alpine
+    image: node:25-alpine
     working_dir: /workspace/frontend
     command: sh -lc "npm ci && npm run dev -- --host 0.0.0.0 --port 5174"
     ports:
